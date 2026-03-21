@@ -4,7 +4,7 @@ import google.generativeai as genai
 
 app = FastAPI()
 
-genai.configure(api_key="AIzaSyDpPLKj183WVJzqt_7Dhft-HTL_8SUvwaU")  # generate API key - https://ai.google.dev/gemini-api/docs/api-key
+genai.configure(api_key="your_api_key")  # generate API key - https://ai.google.dev/gemini-api/docs/api-key
 
 model = genai.GenerativeModel("gemini-2.5-flash")
 
