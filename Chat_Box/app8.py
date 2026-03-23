@@ -22,3 +22,4 @@ async def chat(req: ChatRequest):
     
 # run this command in terminal - uvicorn app8:app --reload
 # open in browser - http://127.0.0.1:8000/docs
+#
